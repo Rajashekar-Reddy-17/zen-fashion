@@ -801,6 +801,30 @@
       ],
       "total": 6597,
       "date": "1/6/2026, 2:14:55 PM"
+    },
+    {
+      "id": "order_1768552173656",
+      "userEmail": "user@gmail.com",
+      "items": [
+        {
+          "id": "7",
+          "name": "Casual Denim Shirt",
+          "style": "Casual",
+          "price": 2199,
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQQM_xsetVPAZZxQQSYG3C6NdJbonWIqW11A&s",
+          "qty": 1
+        },
+        {
+          "id": "6",
+          "name": "Casual Hoodie",
+          "style": "Casual",
+          "price": 2099,
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2IYQaqf5BmzPiDc5t3f2i3CI-aKilvU2PnQ&s",
+          "qty": 1
+        }
+      ],
+      "total": 4298,
+      "date": "1/16/2026, 1:59:33 PM"
     }
   ]
 }
